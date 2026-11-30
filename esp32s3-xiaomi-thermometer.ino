@@ -129,16 +129,17 @@
   [RU] Настройки платы в Arduino IDE (Инструменты)
   ------------------------------------------------
   Плата: "ESP32S3 Dev Module"; USB CDC On Boot: Disabled;
-  Частота CPU: 240 МГц; режим Flash: QIO; размер Flash: 16 МБ;
-  Разметка: любая на 16 МБ; PSRAM: OPI PSRAM (или Disabled, если её нет);
+  Частота CPU: 240 МГц; режим Flash: QIO; размер Flash: 4 МБ или больше;
+  Разметка: любая подходящая (например, Default для 4 МБ);
+  PSRAM: OPI PSRAM (или Disabled, если её нет);
   скорость загрузки: 115200.
 
   [EN] Arduino IDE board settings (Tools)
   ---------------------------------------
   Board: "ESP32S3 Dev Module"; USB CDC On Boot: Disabled;
-  CPU Frequency: 240 MHz; Flash Mode: QIO; Flash Size: 16 MB;
-  Partition Scheme: any 16 MB scheme; PSRAM: OPI PSRAM (or Disabled if your
-  chip has no PSRAM); Upload Speed: 115200.
+  CPU Frequency: 240 MHz; Flash Mode: QIO; Flash Size: 4 MB or more;
+  Partition Scheme: any suitable (e.g. Default for 4 MB);
+  PSRAM: OPI PSRAM (or Disabled if your chip has no PSRAM); Upload Speed: 115200.
   ============================================================================
 */
 

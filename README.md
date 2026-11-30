@@ -106,7 +106,7 @@ also keep working with the native Xiaomi gateway at the same time.
 
 | Деталь | Примечание |
 |---|---|
-| ESP32-S3 | Любая плата типа DevKit; PSRAM не обязательна |
+| ESP32-S3 | Любая плата ESP32-S3, Flash от 4 МБ (проверено); PSRAM не обязательна |
 | LYWSD03MMC | Заводская прошивка Xiaomi; 5-байтовый BLE-пакет (температура, влажность, mV батареи) |
 | ST7789 | 240×320, 4-проводной SPI (в прошивке альбомная 320×240, `TFT_ROTATION 1`) |
 | Кнопка BOOT | Встроенная кнопка GPIO0 или внешняя кнопка GPIO0 → GND |
@@ -152,8 +152,8 @@ also keep working with the native Xiaomi gateway at the same time.
 - Плата: **ESP32S3 Dev Module**
 - USB CDC On Boot: **Disabled**
 - Частота CPU: **240 МГц**
-- Режим Flash: **QIO**, размер Flash: **16 МБ**
-- Разметка: любая на 16 МБ
+- Режим Flash: **QIO**, размер Flash: **4 МБ или больше**
+- Разметка: любая подходящая для размера Flash (например, Default для 4 МБ)
 - PSRAM: **OPI PSRAM** или **Disabled** — работают оба варианта
 - Скорость загрузки: **115200**
 
@@ -336,7 +336,7 @@ also keep working with the native Xiaomi gateway at the same time.
 
 | Part | Notes |
 |---|---|
-| ESP32-S3 | Any DevKit-style board; PSRAM is optional |
+| ESP32-S3 | Any ESP32-S3 board; at least 4 MB flash (tested); PSRAM is optional |
 | LYWSD03MMC | Stock Xiaomi firmware; 5-byte BLE packet (temperature, humidity, battery mV) |
 | ST7789 | 240×320, 4-wire SPI (firmware uses landscape 320×240, `TFT_ROTATION 1`) |
 | BOOT button | Onboard GPIO0 button, or external push button GPIO0 → GND |
@@ -383,8 +383,8 @@ Arduino IDE board settings:
 - Board: **ESP32S3 Dev Module**
 - USB CDC On Boot: **Disabled**
 - CPU Frequency: **240 MHz**
-- Flash Mode: **QIO**, Flash Size: **16 MB**
-- Partition Scheme: any 16 MB scheme
+- Flash Mode: **QIO**, Flash Size: **4 MB or more**
+- Partition Scheme: any suitable for the flash size (e.g. Default for 4 MB)
 - PSRAM: **OPI PSRAM** or **Disabled** — both work
 - Upload Speed: **115200**
 
