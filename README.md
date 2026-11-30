@@ -1,18 +1,24 @@
 # Xiaomi LYWSD03MMC Thermometer on ESP32-S3
 
+> [RU] **Внимание:** код написан при помощи искусственного интеллекта. В нём могут быть
+> баги и ошибки. Используйте на свой страх и риск.  
+> [EN] **Note:** this code was written with the help of artificial intelligence. It may
+> contain bugs and errors. Use at your own risk.
+
 [RU] Термометр Xiaomi LYWSD03MMC на ESP32-S3 + дисплей ST7789 240×320 (SPI)  
 [EN] Xiaomi LYWSD03MMC thermometer on ESP32-S3 + ST7789 240×320 SPI display
 
 [RU] Прошивка находит рядом градусники Xiaomi LYWSD03MMC, подключается к одному из них и
 периодически читает температуру, влажность и напряжение батареи. Показания выводятся на
-экран ST7789 — без телефона и облачных сервисов. Датчик должен быть прошит кастомной
-прошивкой pvvx/ATC: программа читает 5-байтовый BLE-пакет, со стоковой прошивкой Xiaomi
-данные получить нельзя.
+экран ST7789 — без телефона и облачных сервисов. Проверено с заводской прошивкой Xiaomi:
+программа читает 5-байтовый BLE-пакет (температура, влажность, mV батареи). Датчик может
+одновременно работать и с родным шлюзом Xiaomi.
 
 [EN] The firmware finds nearby Xiaomi LYWSD03MMC thermometers, connects to one of them and
 periodically reads temperature, humidity and battery voltage. Everything is shown on the
-ST7789 display — no phone and no cloud needed. The sensor must run custom pvvx/ATC firmware:
-the program reads a 5-byte BLE packet, and the stock Xiaomi firmware will not work.
+ST7789 display — no phone and no cloud needed. Tested with the stock Xiaomi firmware:
+the program reads a 5-byte BLE packet (temperature, humidity, battery mV). The sensor can
+also keep working with the native Xiaomi gateway at the same time.
 
 ## [RU] Фотографии устройства / [EN] Device photos
 
@@ -106,7 +112,7 @@ the program reads a 5-byte BLE packet, and the stock Xiaomi firmware will not wo
 | Деталь | Примечание |
 |---|---|
 | ESP32-S3 | Любая плата типа DevKit; PSRAM не обязательна |
-| LYWSD03MMC | Только с прошивкой pvvx/ATC (5-байтовый BLE-пакет); стоковая не подходит |
+| LYWSD03MMC | Заводская прошивка Xiaomi; 5-байтовый BLE-пакет (температура, влажность, mV батареи) |
 | ST7789 | 240×320, 4-проводной SPI (в прошивке альбомная 320×240, `TFT_ROTATION 1`) |
 | Кнопка BOOT | Встроенная кнопка GPIO0 или внешняя кнопка GPIO0 → GND |
 | Иконка батареи | Источник выбирается: BLE-пакет датчика, ADC ESP32 или скрыта |
@@ -336,7 +342,7 @@ the program reads a 5-byte BLE packet, and the stock Xiaomi firmware will not wo
 | Part | Notes |
 |---|---|
 | ESP32-S3 | Any DevKit-style board; PSRAM is optional |
-| LYWSD03MMC | Only with pvvx/ATC firmware (5-byte BLE packet); stock firmware will not work |
+| LYWSD03MMC | Stock Xiaomi firmware; 5-byte BLE packet (temperature, humidity, battery mV) |
 | ST7789 | 240×320, 4-wire SPI (firmware uses landscape 320×240, `TFT_ROTATION 1`) |
 | BOOT button | Onboard GPIO0 button, or external push button GPIO0 → GND |
 | Battery icon | Source is selectable: BLE sensor packet, ESP32 ADC, or hidden |

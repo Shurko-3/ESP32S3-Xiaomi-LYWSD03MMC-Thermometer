@@ -16,8 +16,9 @@
   * Если датчик не сохранён, 30 секунд ищет BLE-устройства и выводит найденные
     градусники: имя слева, MAC-адрес справа, с гарантированным зазором между ними.
     В список попадают только устройства с точным именем "LYWSD03MMC" (до 12 штук).
-    Датчик должен быть с прошивкой pvvx/ATC (не стоковая Xiaomi): BLE-пакет из 5 байт —
-    температура (2 байта со знаком), влажность (1 байт), напряжение батареи (2 байта, мВ).
+    Проверено с заводской прошивкой Xiaomi: BLE-пакет из 5 байт — температура
+    (2 байта со знаком), влажность (1 байт), напряжение батареи (2 байта, мВ).
+    Датчик может работать параллельно с родным шлюзом Xiaomi.
     После поиска список ждёт выбора ещё 30 с; в верхней строке справа видна подсказка
     `autoconnect` с обратным отсчётом. Без короткого нажатия или удержания подключается
     первый в списке, и при SAVE_SENSOR = 1 его MAC сохраняется. Короткое нажатие или
@@ -68,9 +69,9 @@
   * If no sensor is saved, it scans BLE for 30 seconds and shows the found
     thermometers: name on the left, MAC address on the right, with a guaranteed
     gap between them. Only devices with the exact advertised name "LYWSD03MMC"
-    are listed (up to 12). The sensor must run pvvx/ATC firmware (not the stock Xiaomi
-    one): the 5-byte BLE packet is temperature (signed 2 bytes), humidity (1 byte)
-    and battery voltage (2 bytes, mV). After the scan the list waits another 30 seconds for
+    are listed (up to 12). Tested with the stock Xiaomi firmware: the 5-byte BLE packet is
+    temperature (signed 2 bytes), humidity (1 byte) and battery voltage (2 bytes, mV).
+    The sensor can also keep working with the native Xiaomi gateway at the same time. After the scan the list waits another 30 seconds for
     a choice; the top line shows `autoconnect` with a countdown on the right.
     Without a short press or hold, the first device is connected, and with SAVE_SENSOR = 1
     its MAC is saved. A short press or hold in the list cancels auto-connect; a double
