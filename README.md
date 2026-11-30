@@ -1,10 +1,5 @@
 # Xiaomi LYWSD03MMC Thermometer on ESP32-S3
 
-> [RU] **Внимание:** код написан при помощи искусственного интеллекта. В нём могут быть
-> баги и ошибки. Используйте на свой страх и риск.  
-> [EN] **Note:** this code was written with the help of artificial intelligence. It may
-> contain bugs and errors. Use at your own risk.
-
 [RU] Термометр Xiaomi LYWSD03MMC на ESP32-S3 + дисплей ST7789 240×320 (SPI)  
 [EN] Xiaomi LYWSD03MMC thermometer on ESP32-S3 + ST7789 240×320 SPI display
 
@@ -504,3 +499,9 @@ four colors are used. If PSRAM is present, the sprite is placed there automatica
 ## License / Лицензия
 
 MIT License. Copyright (c) 2026 Shurko-3. See `LICENSE`.
+
+---
+
+Код написан с помощью AI, в нём могут быть баги и ошибки. Используйте на свой страх и риск ))
+
+Code written with the help of AI. It may contain bugs and errors. Use at your own risk ))
